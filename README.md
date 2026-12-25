@@ -2,7 +2,7 @@
 
 Мониторинг компьютера и стресс-тесты для Windows 10 и 11 x64. Данные хранятся локально. Есть четыре варианта оформления, русский и английский интерфейсы.
 
-[Скачать приложение для Windows](https://github.com/DimaPoseydon/SystemPulse/releases/latest) · [Руководство](docs/GUIDE-ru.md) · [English](docs/QUICKSTART-en.md)
+[Скачать приложение для Windows](https://github.com/DimaPoseydon/SystemPulse-new/releases/latest) · [Руководство](docs/GUIDE-ru.md) · [English](docs/QUICKSTART-en.md)
 
 ## Запуск
 
