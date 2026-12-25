@@ -1,0 +1,17 @@
+target/
+.idea/
+.vscode/
+*.iml
+*.db
+*.db-wal
+*.db-shm
+*.log
+.DS_Store
+
+# Portable images are distributed through GitHub Releases.
+/SystemPulse.exe
+/SystemPulse.ico
+/runtime/
+/app/
+/dist/
+/SystemPulse-*.zip

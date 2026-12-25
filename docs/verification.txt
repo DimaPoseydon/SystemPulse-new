@@ -1,0 +1,83 @@
+
+Thanks for using JUnit! Support its development at https://junit.org/sponsoring
+
+Dec 25, 2026 2:42:45 PM com.sun.javafx.application.PlatformImpl startup
+WARNING: Unsupported JavaFX configuration: classes were loaded from 'unnamed module @17f6480'
+╷
+├─ JUnit Platform Suite ✔
+├─ JUnit Jupiter ✔
+│  ├─ AssessmentTest ✔
+│  │  ├─ abortAndLostSensorsDoNotImplyFault() ✔
+│  │  ├─ usesWorstPeakEvenWithSparseLogging() ✔
+│  │  ├─ missingOrPartialTemperatureNeverGivesAllClear() ✔
+│  │  ├─ completedHealthyRunOnlyUsesApplicableLimits() ✔
+│  │  └─ incorrectResultsAndHardwareWarningsAreFailures() ✔
+│  ├─ DesktopTest ✔
+│  │  └─ allSectionsAndUiHeartbeat() 14470 ms ✔
+│  ├─ MonitorTest ✔
+│  │  ├─ expiredThermalReadingIsNeverRestamped() ✔
+│  │  └─ timeoutIsolatedFromStalledInventoryWithLongInterval() ✔
+│  ├─ ProcessProviderTest ✔
+│  │  ├─ mirroredCumulativeTimesDoNotTurnIntoFictitiousLoads() ✔
+│  │  ├─ recycledPidAndResetCountersNeverInheritHistory() ✔
+│  │  ├─ ratesArePerSecondAndCpuIsNormalized() ✔
+│  │  └─ backgroundOrUnknownProcessCannotReceiveWindowActions() ✔
+│  ├─ SafetyTest ✔
+│  │  ├─ watchdogDetectsHungWorkerEvenWithFreshSamples() ✔
+│  │  ├─ watchdogStopsWithoutPoller() ✔
+│  │  ├─ explicitConsentIsScopedAndLostSensorStillStops() ✔
+│  │  ├─ overheatLossStopAndShutdown() ✔
+│  │  ├─ resourcesAndDuration() ✔
+│  │  ├─ workerFailureIsReported() ✔
+│  │  ├─ consentDoesNotBypassHeatOrMemoryChecks() ✔
+│  │  ├─ cpuAndMemoryBatchesMakeProgress() ✔
+│  │  ├─ gpuAndDiskCanUseBuiltInModeWithoutThermometers() ✔
+│  │  ├─ missingHotAndStaleStart() ✔
+│  │  └─ warningRequired() ✔
+│  ├─ EmbeddedSensorsTest ✔
+│  │  ├─ ccdAndHybridCoresAreRecognisedButBoardAndHeadroomAreNot() ✔
+│  │  ├─ unsupportedAndPartialFramesCannotFakeMeasurements() ✔
+│  │  └─ intelAmdAndGpuWithoutExternalWmi() ✔
+│  ├─ LanguageTest ✔
+│  │  ├─ bothLocalesHaveTheSameKeys() ✔
+│  │  └─ englishWinsOnRussianWindows() ✔
+│  ├─ MeasurementTest ✔
+│  │  ├─ boundedSeriesAndSessionStats() ✔
+│  │  ├─ realOshiPoll() ✔
+│  │  ├─ deniedElevationIsNonFatal() ✔
+│  │  ├─ tickDeltaAndReset() ✔
+│  │  ├─ malformedSettingsCannotDisableLimits() ✔
+│  │  ├─ vendorParsersHandleUnavailableFields() ✔
+│  │  └─ firstSampleAndUnsupportedAreNeverZero() ✔
+│  ├─ ExportDetailTest ✔
+│  │  ├─ bothLevelsAndSourcesInEachFormat() ✔
+│  │  ├─ heatAndMissingSamplesKeepTheSameVerdict() ✔
+│  │  └─ noOverwriteOrTemporaryFileLeak() ✔
+│  ├─ PersistenceTest ✔
+│  │  ├─ alertsDeduplicatedAndPollerTerminates() ✔
+│  │  ├─ exportsOpenAndEscapeUntrustedFields() ✔
+│  │  └─ migrationsTransactionsReadbackBackupAndRetention() ✔
+│  ├─ ReportMetricTest ✔
+│  │  ├─ unitsAndDiskNames() ✔
+│  │  └─ friendlyReportsKeepMachineKeysOnlyInJson(Path) ✔
+│  └─ PresentationTest ✔
+│     ├─ summaryIsGroupedSearchableAndDoesNotLeakIdentifiers() ✔
+│     ├─ temperatureChangesWithTheMeasurement() ✔
+│     ├─ memoryAndDrivesKeepCapacityAndFailureInfo() ✔
+│     └─ allPalettesDefineChartAndControlColors() ✔
+└─ JUnit Vintage ✔
+
+Test run finished after 33294 ms
+[        15 containers found      ]
+[         0 containers skipped    ]
+[        15 containers started    ]
+[         0 containers aborted    ]
+[        15 containers successful ]
+[         0 containers failed     ]
+[        47 tests found           ]
+[         0 tests skipped         ]
+[        47 tests started         ]
+[         0 tests aborted         ]
+[        47 tests successful      ]
+[         0 tests failed          ]
+
